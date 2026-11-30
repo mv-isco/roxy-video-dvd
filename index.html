@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROXY VIDEO &amp; DVD — Collector's Physical Cinema Archive · Est. 1999</title>
+  <meta name="description" content="Retro boutique DVD store curating 20 iconic collector's edition movies on physical disc. Widescreen transfers, original booklets, Dolby 5.1 &amp; DTS editions.">
+
+  <!-- Retro Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Mono:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Subtle Analog 35mm Film Grain Layer -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Top Cinema Marquee Ribbon -->
+  <div class="marquee-ribbon" role="region" aria-label="Store announcements">
+    <div class="marquee-track">
+      <span>★ BUY ANY 3 DVDS &amp; GET 15% OFF AUTOMATICALLY</span>
+      <span>★ FREE INSURED MEDIA MAIL OVER $50</span>
+      <span>★ USE PROMO CODE <strong>RETRO10</strong> FOR EXTRA 10% OFF</span>
+      <span>★ ALL 20 ARCHIVAL EDITIONS INSPECTED &amp; GUARANTEED SCRATCH-FREE</span>
+      <span>★ ORIGINAL BOOKLETS, SLIPCOVERS &amp; DIRECTOR COMMENTARIES INCLUDED</span>
+      <!-- Duplicated seamlessly for infinite marquee loop -->
+      <span aria-hidden="true">★ BUY ANY 3 DVDS &amp; GET 15% OFF AUTOMATICALLY</span>
+      <span aria-hidden="true">★ FREE INSURED MEDIA MAIL OVER $50</span>
+      <span aria-hidden="true">★ USE PROMO CODE <strong>RETRO10</strong> FOR EXTRA 10% OFF</span>
+      <span aria-hidden="true">★ ALL 20 ARCHIVAL EDITIONS INSPECTED &amp; GUARANTEED SCRATCH-FREE</span>
+      <span aria-hidden="true">★ ORIGINAL BOOKLETS, SLIPCOVERS &amp; DIRECTOR COMMENTARIES INCLUDED</span>
+    </div>
+  </div>
+
+  <!-- Sticky Boutique Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Roxy Video and DVD Home">
+        <span class="brand-disc-icon" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">ROXY <em>VIDEO &amp; DVD</em></span>
+          <span class="brand-sub">COLLECTOR'S DISC VAULT · EST. 1999</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#collection" class="nav-link">20-Film Vault</a>
+        <a href="#bundle-banner" class="nav-link">Crate Deal</a>
+        <a href="#physical-media" class="nav-link">Why Physical?</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="open-roulette-btn" title="Pick a random classic from the 20-film vault">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <circle cx="12" cy="12" r="2.5"/>
+            <path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>
+          </svg>
+          <span class="btn-label">Staff Spin</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="open-watchlist-btn" aria-label="Open saved watchlist">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+          </svg>
+          <span class="btn-label">Watchlist</span>
+          <span class="badge-count" id="watchlist-count">0</span>
+        </button>
+
+        <button type="button" class="cart-trigger-btn" id="open-cart-btn" aria-label="Open shopping bag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span>Bag</span>
+          <span class="cart-count-pill" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Atmospheric Retro Boutique Hero -->
+    <section class="hero-section" aria-label="Featured DVD collection">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="assets/hero-boutique.jpg" alt="" class="hero-bg-img">
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <span class="status-dot"></span>
+            <span>OPEN LATE · ARCHIVAL NTSC &amp; REGION-FREE PRESSINGS</span>
+          </div>
+          <h1 class="hero-title">
+            Own Cinema You Can <em>Hold</em> in Your Hands.
+          </h1>
+          <p class="hero-lead">
+            Step off the streaming carousel and into our curated 20-title vault of legendary films on physical DVD—complete with widescreen masters, original slipcovers, cast commentaries, and printed liner notes.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#collection" class="btn-primary">
+              <span>Browse 20-Film Collection</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <button type="button" class="btn-secondary" id="hero-spin-btn">
+              <span>Spin a Staff Pick</span>
+            </button>
+          </div>
+
+          <dl class="hero-specs">
+            <div class="hero-spec-item">
+              <dt>VAULT TITLES</dt>
+              <dd>20 Iconic Films</dd>
+            </div>
+            <div class="hero-spec-item">
+              <dt>AUDIO MASTERS</dt>
+              <dd>Dolby 5.1 &amp; DTS</dd>
+            </div>
+            <div class="hero-spec-item">
+              <dt>CRATE DEAL</dt>
+              <dd>3+ DVDs = 15% Off</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive Featured 3D DVD Showcase -->
+        <div class="hero-showcase">
+          <div class="showcase-card" id="hero-showcase-card">
+            <div class="showcase-header">
+              <span class="showcase-tag" id="hero-featured-cat">VAULT SPOTLIGHT · RX-001</span>
+              <div class="showcase-nav">
+                <button type="button" class="mini-circle-btn" id="hero-prev-btn" aria-label="Previous spotlight DVD">‹</button>
+                <button type="button" class="mini-circle-btn" id="hero-next-btn" aria-label="Next spotlight DVD">›</button>
+              </div>
+            </div>
+
+            <div class="showcase-stage" id="hero-dvd-stage">
+              <!-- Populated by app.js with 3D Amaray DVD Case & Peeking Optical Disc -->
+            </div>
+
+            <div class="showcase-meta">
+              <div class="showcase-title-row">
+                <div>
+                  <h2 class="showcase-movie-title" id="hero-movie-title">The Godfather</h2>
+                  <p class="showcase-movie-sub" id="hero-movie-sub">1972 · Francis Ford Coppola · 2-Disc Collector's Edition</p>
+                </div>
+                <span class="showcase-price" id="hero-movie-price">$24.99</span>
+              </div>
+              <p class="showcase-staff-note" id="hero-staff-note"></p>
+              <div class="showcase-actions">
+                <button type="button" class="btn-primary btn-sm" id="hero-add-btn">Add to Bag</button>
+                <button type="button" class="btn-ghost btn-sm" id="hero-inspect-btn">Flip &amp; Inspect Case</button>
+              </div>
+              <div class="showcase-dots" id="hero-dots" role="tablist" aria-label="Featured DVD spotlight slides"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Retro Ticket-Stub Deal Banner -->
+    <section class="bundle-strip" id="bundle-banner" aria-label="Crate digger bundle promotion">
+      <div class="container">
+        <div class="ticket-banner">
+          <div class="ticket-left">
+            <span class="ticket-stub-label">ADMIT ONE · CRATE-DIGGER SPECIAL</span>
+            <h2 class="ticket-heading">Build a 3-DVD Weekend Stack &amp; Save 15% Automatically</h2>
+            <p class="ticket-copy">Mix any 3 or more collector's editions from our 20-movie shelf. Stacks with promo code <kbd>RETRO10</kbd> at checkout.</p>
+          </div>
+          <div class="ticket-perforation" aria-hidden="true"></div>
+          <div class="ticket-right">
+            <div class="ticket-meter-label" id="banner-bundle-status">0 / 3 DVDs in your bag</div>
+            <div class="ticket-meter-bar">
+              <div class="ticket-meter-fill" id="banner-bundle-fill" style="width: 0%"></div>
+            </div>
+            <button type="button" class="btn-amber btn-sm" id="banner-copy-code">Copy Code: RETRO10</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 20-Film Collector's Vault Section -->
+    <section class="collection-section" id="collection" aria-label="20 famous DVD movie collection">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <span class="section-eyebrow">COMPLETE ARCHIVAL CATALOG · RX-001 — RX-020</span>
+            <h2 class="section-title">The 20-Film Collector's Shelf</h2>
+          </div>
+          <div class="catalog-counter">
+            Showing <strong id="visible-count">20</strong> of <strong>20</strong> Physical Editions
+          </div>
+        </div>
+
+        <!-- Sticky Retro Control Bar -->
+        <div class="controls-bar">
+          <div class="search-field">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="M21 21l-4.35-4.35"/>
+            </svg>
+            <input type="search" id="search-input" placeholder="Search title, director, actor, year (e.g. Kubrick, 1994, Pacino)..." autocomplete="off" aria-label="Search 20-movie DVD collection">
+            <button type="button" class="clear-search-btn" id="clear-search-btn" aria-label="Clear search" hidden>×</button>
+          </div>
+
+          <div class="control-selects">
+            <label class="select-wrap">
+              <span class="select-prefix">ERA</span>
+              <select id="decade-filter" aria-label="Filter by decade">
+                <option value="all">All Eras (1942–2008)</option>
+                <option value="classic">Classics (40s–70s)</option>
+                <option value="1980s">1980s</option>
+                <option value="1990s">1990s</option>
+                <option value="2000s">2000s</option>
+              </select>
+            </label>
+
+            <label class="select-wrap">
+              <span class="select-prefix">EDITION</span>
+              <select id="edition-filter" aria-label="Filter by DVD edition">
+                <option value="all">All Editions</option>
+                <option value="collectors">Collector's &amp; Special</option>
+                <option value="multi-disc">Multi-Disc Sets (2–4)</option>
+                <option value="directors-cut">Director's / Extended</option>
+              </select>
+            </label>
+
+            <label class="select-wrap">
+              <span class="select-prefix">SORT</span>
+              <select id="sort-select" aria-label="Sort movies">
+                <option value="catalog">Catalog # (01–20)</option>
+                <option value="year-asc">Year: Oldest First</option>
+                <option value="year-desc">Year: Newest First</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating-desc">IMDb Rating</option>
+              </select>
+            </label>
+
+            <div class="view-toggle" role="group" aria-label="Shelf display mode">
+              <button type="button" class="view-btn is-active" data-view="grid" id="view-grid-btn" aria-pressed="true" title="DVD Case Grid">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/>
+                  <rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>
+                </svg>
+                <span>Cases</span>
+              </button>
+              <button type="button" class="view-btn" data-view="spines" id="view-spines-btn" aria-pressed="false" title="Video Store Spine Rack">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="3" width="4" height="18"/><rect x="10" y="3" width="4" height="18"/><rect x="17" y="3" width="4" height="18"/>
+                </svg>
+                <span>Spines</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Genre Filter Pills -->
+        <div class="genre-pills" id="genre-pills" role="tablist" aria-label="Filter movies by genre">
+          <button type="button" class="genre-pill is-active" data-genre="all" role="tab" aria-selected="true">All Genres <span class="pill-n">20</span></button>
+          <button type="button" class="genre-pill" data-genre="crime" role="tab" aria-selected="false">Crime &amp; Noir <span class="pill-n">4</span></button>
+          <button type="button" class="genre-pill" data-genre="scifi" role="tab" aria-selected="false">Sci-Fi <span class="pill-n">3</span></button>
+          <button type="button" class="genre-pill" data-genre="adventure" role="tab" aria-selected="false">Adventure &amp; Fantasy <span class="pill-n">4</span></button>
+          <button type="button" class="genre-pill" data-genre="thriller" role="tab" aria-selected="false">Thriller &amp; Horror <span class="pill-n">4</span></button>
+          <button type="button" class="genre-pill" data-genre="drama" role="tab" aria-selected="false">Drama <span class="pill-n">3</span></button>
+          <button type="button" class="genre-pill" data-genre="classic" role="tab" aria-selected="false">Classic &amp; Animation <span class="pill-n">2</span></button>
+        </div>
+
+        <!-- Shelf Container (Rendered dynamically in Cases or Spines view) -->
+        <div class="dvd-shelf-grid" id="movie-grid" aria-live="polite"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-disc-graphic" aria-hidden="true"></div>
+          <h3>No discs matched that aisle search.</h3>
+          <p>Try clearing your filter or resetting the shelf to browse all 20 archival films.</p>
+          <button type="button" class="btn-secondary" id="reset-filters-btn">Reset All Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Feature: Why Physical Media + Interactive Retro DVD Player Deck -->
+    <section class="editorial-section" id="physical-media" aria-label="Why collect physical DVDs">
+      <div class="container editorial-grid">
+        <div class="editorial-copy">
+          <span class="section-eyebrow">PERMANENT OWNERSHIP · NO EXPIRING LICENSES</span>
+          <h2 class="section-title">No Algorithms. No Disappearing Catalogs. Just Real Cinema.</h2>
+          <p class="editorial-text">
+            Every Roxy Vault disc is hand-checked under tungsten inspection lamps for mirror-clean playback surfaces, original studio chapter inserts, and lossless surround mixes. Pop open the snap case, drop the disc in the tray, and watch the animated menu boot up—no Wi-Fi required.
+          </p>
+
+          <ul class="editorial-pillars">
+            <li>
+              <span class="pillar-num">01</span>
+              <div>
+                <strong>Original Director Commentaries</strong>
+                <p>Hours of archival film-school tracks from Coppola, Scorsese, Fincher, and Spielberg never licensed to streaming apps.</p>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">02</span>
+              <div>
+                <strong>Authentic 1999–2008 Packaging</strong>
+                <p>From <em>The Matrix</em> cardboard snapper case to the 4-disc <em>Fellowship</em> forest-green book box.</p>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">03</span>
+              <div>
+                <strong>Shipped in Crush-Proof Mailers</strong>
+                <p>Every order ships inside archival poly sleeves and reinforced cardboard mailers with a printed Roxy receipt.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tactile Interactive Retro DVD Player Deck & CRT Monitor -->
+        <div class="retro-hardware-wrap">
+          <div class="crt-monitor">
+            <div class="crt-bezel">
+              <div class="crt-screen" id="crt-screen">
+                <div class="crt-scanlines" aria-hidden="true"></div>
+                <div class="crt-osd-top">
+                  <span class="osd-badge" id="crt-osd-state">▶ PLAY</span>
+                  <span class="osd-format">DOLBY DIGITAL 5.1 · 16:9</span>
+                </div>
+                <div class="crt-scene-body">
+                  <div class="crt-now-label">NOW SPINNING IN DECK 01</div>
+                  <div class="crt-movie-name" id="crt-movie-name">THE GODFATHER (1972)</div>
+                  <div class="crt-movie-specs" id="crt-movie-specs">CH 04 · 1.85:1 ANAMORPHIC · REGION 1</div>
+                </div>
+                <div class="crt-osd-bottom">
+                  <span id="crt-timecode">01:14:22</span>
+                  <span>ROXY ARCHIVE CRT-27</span>
+                </div>
+              </div>
+              <div class="crt-chin">
+                <span class="crt-brand">TRINITRON · ROXY</span>
+                <span class="crt-power-led"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dvd-player-deck">
+            <div class="deck-top-row">
+              <div class="deck-tray">
+                <span class="deck-dvd-emblem">DVD VIDEO</span>
+                <div class="deck-tray-slot" id="deck-tray-slot"></div>
+              </div>
+              <div class="deck-vfd">
+                <span class="vfd-flags">DTS · 5.1 · NTSC</span>
+                <span class="vfd-readout" id="deck-vfd-readout">DISC 01 · 01:14:22</span>
+              </div>
+            </div>
+            <div class="deck-controls">
+              <button type="button" class="deck-btn" id="deck-prev-btn" title="Previous Disc">⏮ PREV</button>
+              <button type="button" class="deck-btn is-lit" id="deck-play-btn" title="Play / Pause Disc">⏯ PLAY</button>
+              <button type="button" class="deck-btn" id="deck-next-btn" title="Next Disc">NEXT ⏭</button>
+              <button type="button" class="deck-btn deck-btn-amber" id="deck-inspect-btn" title="Inspect current disc in vault">⏏ INSPECT</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Retro Boutique Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-name">ROXY <em>VIDEO &amp; DVD</em></div>
+        <p class="footer-tagline">418 Mercer St · Est. 1999 · Dedicated to physical cinema, director's cuts, and midnight shelf browsing.</p>
+        <p class="footer-hours">OPEN DAILY 11:00 AM — MIDNIGHT · ONLINE VAULT 24/7</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Vault Aisles</h4>
+        <ul>
+          <li><a href="#collection" data-footer-genre="crime">Crime &amp; Neo-Noir</a></li>
+          <li><a href="#collection" data-footer-genre="scifi">Classic Sci-Fi</a></li>
+          <li><a href="#collection" data-footer-genre="thriller">Horror &amp; Thriller</a></li>
+          <li><a href="#collection" data-footer-genre="adventure">Adventure &amp; Fantasy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Collector Promises</h4>
+        <ul>
+          <li>Mirror-Surface Playback Guarantee</li>
+          <li>3+ DVDs Automatic 15% Bundle</li>
+          <li>Free Insured Shipping Over $50</li>
+          <li>Promo Code: <strong>RETRO10</strong></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 1999–2026 ROXY VIDEO &amp; DVD ARCHIVE. ALL RIGHTS RESERVED.</span>
+      <span class="footer-tech">NTSC · DOLBY DIGITAL · DTS · 16:9 WIDESCREEN</span>
+    </div>
+  </footer>
+
+  <!-- DVD Case Inspector Modal (Front / Back 3D Case Flip) -->
+  <div class="modal-overlay" id="movie-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-shell">
+      <button type="button" class="modal-close-btn" id="close-modal-btn" aria-label="Close DVD inspector">×</button>
+
+      <div class="modal-grid">
+        <!-- Left: Flippable Physical DVD Keep-Case -->
+        <div class="modal-case-column">
+          <div class="flip-scene" id="modal-flip-scene">
+            <div class="flip-card" id="modal-flip-card">
+              <!-- Front Face -->
+              <div class="flip-face flip-front" id="modal-front-face"></div>
+              <!-- Back Face (Authentic Retro DVD Back Jacket) -->
+              <div class="flip-face flip-back" id="modal-back-face"></div>
+            </div>
+          </div>
+
+          <div class="flip-controls">
+            <button type="button" class="btn-secondary btn-sm" id="flip-case-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/>
+                <path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>
+              </svg>
+              <span id="flip-case-label">Flip to Back Cover &amp; Specs</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Collector's Details & Purchase Controls -->
+        <div class="modal-info-column">
+          <div class="modal-top-badges" id="modal-badges"></div>
+          <h2 class="modal-title" id="modal-title">Movie Title</h2>
+          <p class="modal-byline" id="modal-byline"></p>
+
+          <div class="modal-price-block">
+            <span class="modal-price" id="modal-price">$19.99</span>
+            <span class="modal-original-price" id="modal-original-price" hidden></span>
+            <span class="modal-stock-pill" id="modal-stock"></span>
+          </div>
+
+          <p class="modal-synopsis" id="modal-synopsis"></p>
+
+          <div class="modal-staff-box">
+            <span class="staff-box-label">ROXY CLERK NOTE</span>
+            <p id="modal-staff-note"></p>
+          </div>
+
+          <div class="modal-specs-grid" id="modal-specs-grid"></div>
+
+          <div class="modal-bonuses">
+            <h3>DVD Special Features &amp; Extras</h3>
+            <ul id="modal-bonuses-list"></ul>
+          </div>
+
+          <div class="modal-purchase-bar">
+            <div class="qty-stepper" aria-label="Quantity selector">
+              <button type="button" id="modal-qty-minus" aria-label="Decrease quantity">−</button>
+              <span id="modal-qty-val">1</span>
+              <button type="button" id="modal-qty-plus" aria-label="Increase quantity">+</button>
+            </div>
+
+            <button type="button" class="btn-primary modal-add-btn" id="modal-add-to-cart">
+              Add to Bag
+            </button>
+
+            <button type="button" class="btn-ghost modal-watch-btn" id="modal-watchlist-btn" aria-label="Save to watchlist">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+              </svg>
+              <span id="modal-watch-label">Save</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Staff Spin Randomizer Modal -->
+  <div class="modal-overlay" id="roulette-modal" role="dialog" aria-modal="true" aria-labelledby="roulette-heading" hidden>
+    <div class="roulette-shell">
+      <button type="button" class="modal-close-btn" id="close-roulette-btn" aria-label="Close staff pick spinner">×</button>
+      <span class="section-eyebrow">CAN'T DECIDE TONIGHT'S DOUBLE FEATURE?</span>
+      <h2 id="roulette-heading">Roxy Clerk's Shelf Spinner</h2>
+      <div class="roulette-display" id="roulette-display">
+        <div class="roulette-title" id="roulette-title">Press Spin to Pull a Classic</div>
+        <div class="roulette-sub" id="roulette-sub">20 iconic DVDs loaded in the carousel</div>
+      </div>
+      <div class="roulette-actions">
+        <button type="button" class="btn-primary" id="roulette-spin-trigger">Spin the Vault</button>
+        <button type="button" class="btn-secondary" id="roulette-inspect-trigger" hidden>Inspect This DVD</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Retro Thermal Paper Receipt Shopping Bag & Checkout Drawer -->
+  <div class="drawer-backdrop" id="cart-drawer-backdrop" hidden>
+    <aside class="receipt-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+      <div class="receipt-paper">
+        <div class="receipt-top-edge" aria-hidden="true"></div>
+
+        <div class="receipt-header">
+          <div>
+            <h2 id="cart-drawer-title">ROXY VIDEO &amp; DVD</h2>
+            <p class="receipt-sub">418 MERCER ST · REGISTER #02 · PHYSICAL MEDIA</p>
+          </div>
+          <button type="button" class="receipt-close-btn" id="close-cart-btn" aria-label="Close shopping bag">×</button>
+        </div>
+
+        <!-- Bundle & Shipping Progress inside Receipt -->
+        <div class="receipt-perks" id="receipt-perks">
+          <div class="perk-line" id="receipt-bundle-msg">Add 3 DVDs for 15% off automatically</div>
+          <div class="perk-line" id="receipt-ship-msg">Free insured shipping at $50.00</div>
+        </div>
+
+        <!-- View 1: Bag Items -->
+        <div class="receipt-body" id="cart-items-view">
+          <div id="cart-items-list" class="receipt-items"></div>
+
+          <div class="receipt-empty" id="cart-empty-state" hidden>
+            <p class="receipt-empty-title">YOUR CRATE IS EMPTY</p>
+            <p>Browse our 20 collector's DVDs and build a 3-disc stack for 15% off.</p>
+            <button type="button" class="receipt-btn-dark" id="cart-browse-btn">Browse the Vault</button>
+          </div>
+
+          <!-- Promo & Totals -->
+          <div class="receipt-totals-area" id="cart-totals-area">
+            <form class="promo-form" id="promo-form">
+              <input type="text" id="promo-input" placeholder="PROMO CODE (TRY RETRO10)" autocomplete="off" aria-label="Promo code">
+              <button type="submit">APPLY</button>
+            </form>
+            <p class="promo-feedback" id="promo-feedback" aria-live="polite"></p>
+
+            <div class="receipt-divider">----------------------------------------</div>
+
+            <dl class="receipt-summary">
+              <div class="sum-row"><dt>SUBTOTAL</dt><dd id="sum-subtotal">$0.00</dd></div>
+              <div class="sum-row sum-discount" id="sum-bundle-row" hidden><dt>3+ DVD BUNDLE (15%)</dt><dd id="sum-bundle">-$0.00</dd></div>
+              <div class="sum-row sum-discount" id="sum-promo-row" hidden><dt id="sum-promo-label">PROMO CODE</dt><dd id="sum-promo">-$0.00</dd></div>
+              <div class="sum-row"><dt>MEDIA MAIL SHIPPING</dt><dd id="sum-shipping">$4.99</dd></div>
+              <div class="sum-row sum-total"><dt>TOTAL DUE</dt><dd id="sum-total">$0.00</dd></div>
+            </dl>
+
+            <button type="button" class="receipt-btn-primary" id="proceed-checkout-btn">
+              PROCEED TO COUNTER CHECKOUT →
+            </button>
+          </div>
+        </div>
+
+        <!-- View 2: Counter Checkout Form -->
+        <form class="receipt-body" id="checkout-form-view" hidden>
+          <button type="button" class="receipt-back-link" id="back-to-bag-btn">← Back to Bag</button>
+          <h3 class="checkout-section-title">SHIPPING &amp; COUNTER DETAILS</h3>
+
+          <label class="receipt-field">
+            <span>FULL NAME</span>
+            <input type="text" id="co-name" required placeholder="Alex Mercer">
+          </label>
+          <label class="receipt-field">
+            <span>EMAIL FOR RECEIPT</span>
+            <input type="email" id="co-email" required placeholder="alex@cinema.org">
+          </label>
+          <label class="receipt-field">
+            <span>SHIPPING ADDRESS</span>
+            <input type="text" id="co-address" required placeholder="742 Evergreen Terrace, Apt 4B">
+          </label>
+          <div class="receipt-field-row">
+            <label class="receipt-field">
+              <span>CITY</span>
+              <input type="text" id="co-city" required placeholder="New York">
+            </label>
+            <label class="receipt-field">
+              <span>ZIP CODE</span>
+              <input type="text" id="co-zip" required placeholder="10012">
+            </label>
+          </div>
+
+          <fieldset class="payment-fieldset">
+            <legend>PAYMENT METHOD</legend>
+            <label class="pay-option">
+              <input type="radio" name="payment" value="card" checked>
+              <span>Credit / Debit Card (Demo)</span>
+            </label>
+            <label class="pay-option">
+              <input type="radio" name="payment" value="voucher">
+              <span>Roxy Member Store Credit</span>
+            </label>
+          </fieldset>
+
+          <div class="receipt-divider">----------------------------------------</div>
+          <div class="sum-row sum-total">
+            <span>ORDER TOTAL</span>
+            <span id="checkout-total-display">$0.00</span>
+          </div>
+
+          <button type="submit" class="receipt-btn-primary">COMPLETE ORDER &amp; PRINT RECEIPT</button>
+        </form>
+
+        <!-- View 3: Stamped Order Confirmation -->
+        <div class="receipt-body receipt-confirmed" id="checkout-success-view" hidden>
+          <div class="rubber-stamp">PAID · ARCHIVE RESERVED</div>
+          <p class="confirm-order-no" id="confirm-order-no">ORDER #RX-99421</p>
+          <p class="confirm-note" id="confirm-note"></p>
+          <div class="receipt-divider">----------------------------------------</div>
+          <div id="confirm-items-summary" class="confirm-items"></div>
+          <div class="receipt-divider">----------------------------------------</div>
+          <div class="sum-row sum-total">
+            <span>AMOUNT PAID</span>
+            <span id="confirm-total-paid">$0.00</span>
+          </div>
+          <p class="confirm-footer-msg">THANK YOU FOR SUPPORTING PHYSICAL MEDIA!<br>BE KIND, KEEP THE BOOKLET INSIDE.</p>
+          <button type="button" class="receipt-btn-dark" id="confirm-done-btn">RETURN TO THE VAULT</button>
+        </div>
+
+        <div class="receipt-bottom-edge" aria-hidden="true"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Watchlist Drawer -->
+  <div class="drawer-backdrop" id="watchlist-drawer-backdrop" hidden>
+    <aside class="watchlist-drawer" role="dialog" aria-modal="true" aria-labelledby="watchlist-drawer-title">
+      <div class="watchlist-header">
+        <div>
+          <span class="section-eyebrow">SAVED FOR LATER</span>
+          <h2 id="watchlist-drawer-title">Your Watchlist Crate</h2>
+        </div>
+        <button type="button" class="modal-close-btn static-close" id="close-watchlist-btn" aria-label="Close watchlist">×</button>
+      </div>
+      <div class="watchlist-body" id="watchlist-items"></div>
+    </aside>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
